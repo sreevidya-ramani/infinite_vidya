@@ -1,0 +1,425 @@
+{
+  "slides": [
+    {
+      "slideNumber": 1,
+      "slide_type": "hook",
+      "variant": "dark",
+      "components": [
+        {
+          "type": "logo"
+        },
+        {
+          "type": "stat_row",
+          "items": [
+            {
+              "number": "6",
+              "label": "years\nof experience."
+            },
+            {
+              "number": "40+",
+              "label": "applications."
+            },
+            {
+              "number": "0",
+              "label": "callbacks."
+            }
+          ]
+        },
+        {
+          "type": "bottom_callout",
+          "text": "What was wrong?"
+        },
+        {
+          "type": "footer_wave"
+        },
+        {
+          "type": "swipe_arrow"
+        }
+      ]
+    },
+    {
+      "slideNumber": 2,
+      "slide_type": "content",
+      "variant": "light",
+      "components": [
+        {
+          "type": "logo"
+        },
+        {
+          "type": "slide_number"
+        },
+        {
+          "type": "dots"
+        },
+        {
+          "type": "title",
+          "parts": [
+            {
+              "text": "Meet Priya:",
+              "color": "black"
+            },
+            {
+              "text": "5 Years in Marketing,",
+              "color": "gold"
+            }
+          ]
+        },
+        {
+          "type": "gold_divider"
+        },
+        {
+          "type": "body_text",
+          "text": "She applied to 50+ jobs each month\u2014but got zero callbacks."
+        },
+        {
+          "type": "growth_icon"
+        },
+        {
+          "type": "footer_wave"
+        },
+        {
+          "type": "swipe_arrow"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "variant": "light",
+      "slide_type": "content",
+      "components": [
+        {
+          "type": "logo"
+        },
+        {
+          "type": "slide_number"
+        },
+        {
+          "type": "dots"
+        },
+        {
+          "type": "title",
+          "parts": [
+            {
+              "text": "Her Resume Was",
+              "color": "black"
+            },
+            {
+              "text": "Picture Perfect.",
+              "color": "gold"
+            }
+          ]
+        },
+        {
+          "type": "gold_divider"
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Clean layout",
+            "Clear sections",
+            "No typos"
+          ]
+        },
+        {
+          "type": "growth_icon"
+        },
+        {
+          "type": "footer_wave"
+        },
+        {
+          "type": "swipe_arrow"
+        }
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "variant": "light",
+      "slide_type": "content",
+      "components": [
+        {
+          "type": "logo"
+        },
+        {
+          "type": "slide_number"
+        },
+        {
+          "type": "dots"
+        },
+        {
+          "type": "title",
+          "parts": [
+            {
+              "text": "But It Wasn't",
+              "color": "black"
+            },
+            {
+              "text": "ATS-Optimized.",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "type": "gold_divider"
+        },
+        {
+          "type": "icon_info_card",
+          "icon": "document",
+          "text": "ATS filters out 75% of applications before a recruiter even sees them."
+        },
+        {
+          "type": "growth_icon"
+        },
+        {
+          "type": "footer_wave"
+        },
+        {
+          "type": "swipe_arrow"
+        }
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "variant": "light",
+      "slide_type": "content",
+      "components": [
+        {
+          "type": "logo"
+        },
+        {
+          "type": "slide_number"
+        },
+        {
+          "type": "dots"
+        },
+        {
+          "type": "title",
+          "parts": [
+            {
+              "text": "Vague Achievements =",
+              "color": "black"
+            },
+            {
+              "text": "No Impact.",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "type": "gold_divider"
+        },
+        {
+          "type": "cross_bullet",
+          "items": [
+            "\u201cResponsible for campaigns\u201d",
+            "\u201cHandled social media\u201d"
+          ]
+        },
+        {
+          "type": "growth_icon"
+        },
+        {
+          "type": "footer_wave"
+        },
+        {
+          "type": "swipe_arrow"
+        }
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "variant": "light",
+      "slide_type": "content",
+      "components": [
+        {
+          "type": "logo"
+        },
+        {
+          "type": "slide_number"
+        },
+        {
+          "type": "dots"
+        },
+        {
+          "type": "title",
+          "parts": [
+            {
+              "text": "Priya's",
+              "color": "black"
+            },
+            {
+              "text": "Breakthrough",
+              "color": "gold"
+            }
+          ]
+        },
+        {
+          "type": "gold_divider"
+        },
+        {
+          "type": "bulletlist",
+          "items": [
+            "Tailored her resume for each job",
+            "Used ATS-friendly formatting",
+            "Quantified results: \u201cIncreased sales by 30% in 6 months\u201d"
+          ]
+        },
+        {
+          "type": "growth_icon"
+        },
+        {
+          "type": "footer_wave"
+        },
+        {
+          "type": "swipe_arrow"
+        }
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "variant": "light",
+      "slide_type": "content",
+      "components": [
+        {
+          "type": "logo"
+        },
+        {
+          "type": "slide_number"
+        },
+        {
+          "type": "dots"
+        },
+        {
+          "type": "title",
+          "parts": [
+            {
+              "text": "How She Fixed It",
+              "color": "black"
+            }
+          ]
+        },
+        {
+          "type": "gold_divider"
+        },
+        {
+          "type": "numbered_list",
+          "items": [
+            {
+              "icon": "document",
+              "title": "Standard Fonts",
+              "description": "No graphics or fancy layouts"
+            },
+            {
+              "icon": "search",
+              "title": "Relevant Keywords",
+              "description": "Matched job descriptions"
+            },
+            {
+              "icon": "star",
+              "title": "Specific Achievements",
+              "description": "Added metrics and results"
+            }
+          ]
+        },
+        {
+          "type": "growth_icon"
+        },
+        {
+          "type": "footer_wave"
+        },
+        {
+          "type": "swipe_arrow"
+        }
+      ]
+    },
+    {
+      "slideNumber": 8,
+      "variant": "light",
+      "slide_type": "results",
+      "components": [
+        {
+          "type": "logo"
+        },
+        {
+          "type": "slide_number"
+        },
+        {
+          "type": "dots"
+        },
+        {
+          "type": "title",
+          "parts": [
+            {
+              "text": "3x More",
+              "color": "gold"
+            },
+            {
+              "text": "Shortlists in 1 Month!",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "type": "gold_divider"
+        },
+        {
+          "type": "stat_row",
+          "stats": [
+            {
+              "number": "4",
+              "label": "Interviews"
+            },
+            {
+              "number": "1",
+              "label": "Job Offer"
+            }
+          ]
+        },
+        {
+          "type": "growth_icon"
+        },
+        {
+          "type": "footer_wave"
+        },
+        {
+          "type": "swipe_arrow"
+        }
+      ]
+    },
+    {
+      "slideNumber": 9,
+      "variant": "light",
+      "slide_type": "cta",
+      "components": [
+        {
+          "type": "logo"
+        },
+        {
+          "type": "slide_number"
+        },
+        {
+          "type": "dots"
+        },
+        {
+          "type": "cta_card",
+          "title": "Download Your FREE ATS-Friendly Resume Checklist!",
+          "body": "Comment \u2018ResumeFix\u2019 below to get your copy & start landing interviews."
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Format your resume for ATS",
+            "Use action words that get noticed",
+            "Avoid common rejection pitfalls"
+          ]
+        },
+        {
+          "type": "cta_bar",
+          "text": "COMMENT ResumeFix BELOW"
+        },
+        {
+          "type": "footer_wave"
+        }
+      ]
+    }
+  ]
+}

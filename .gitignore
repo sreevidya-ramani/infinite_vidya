@@ -1,0 +1,8 @@
+.env
+output/
+__pycache__/
+node_modules/
+*.pyc
+settings.json
+DS_Store
+.env
